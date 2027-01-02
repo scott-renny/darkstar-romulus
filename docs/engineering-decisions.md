@@ -3,7 +3,7 @@
 | Decision | Rationale | Consequence |
 |---|---|---|
 | ROMULUS is a standalone platform project | Reusable virtualization and containment are separate from any single lab | DC-11 and future consumers keep their own objectives and evidence |
-| Use existing KVM/QEMU and libvirt | FOSS, available on MAIN-01 and avoids another hypervisor stack | Shared-host risk must be explicit |
+| Use existing KVM/QEMU and libvirt | FOSS, available on Linux workstation and avoids another hypervisor stack | Shared-host risk must be explicit |
 | Dedicated network, not default NAT | Default NAT creates an external path and weakens isolation | No internet updates during exercises; clean provisioning must be separately reviewed |
 | No host bridge address or gateway | Minimize host and cross-network exposure | Local console remains the management path |
 | Scoped nftables tables only | Avoid disturbing production firewall managers and policies | No global ruleset flush/reload |
