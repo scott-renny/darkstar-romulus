@@ -6,7 +6,7 @@ ROMULUS provides a reusable KVM/libvirt-based sandbox for trusted engineering wo
 
 ## Logical layers
 
-1. **Physical host:** DARKSTAR-MAIN-01, an operational workstation. It is shared infrastructure, not a dedicated bare-metal hypervisor.
+1. **Physical host:** the primary Linux engineering workstation. It is shared infrastructure, not a dedicated bare-metal hypervisor.
 2. **Virtualization:** KVM/QEMU and libvirt with local management access.
 3. **Policy layer:** lab-owned nftables tables, a dedicated virtual network, and a canonical expected-policy reference.
 4. **Authorization layer:** libvirt startup hook verifies enrolled guest identity, expected network attachment, policy and active session supervision.
