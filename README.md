@@ -2,7 +2,7 @@
 
 **Secure Virtualization, Isolation and Engineering Sandbox Platform**
 
-ROMULUS is a reusable, security-controlled KVM/QEMU and libvirt platform hosted on DARKSTAR-MAIN-01. It supports trusted engineering experiments, infrastructure validation, troubleshooting, integration testing and recovery rehearsal.
+ROMULUS is a reusable, security-controlled KVM/QEMU and libvirt platform hosted on the primary Linux engineering workstation. It supports trusted engineering experiments, infrastructure validation, troubleshooting, integration testing and recovery rehearsal.
 
 ROMULUS is a platform project, not a cybersecurity curriculum or unrestricted adversary range. Its first planned consumer is **DC-11**, the original COC Phase 10 enterprise identity-security lab. **ARES** remains a separate, broader future cyber range.
 
@@ -16,7 +16,7 @@ This is not unrestricted containment or disaster-recovery acceptance. Complete l
 
 ```mermaid
 flowchart TD
- H["DARKSTAR-MAIN-01 — shared operational host"]
+ H["Primary Linux engineering workstation — shared operational host"]
  V["KVM / QEMU + libvirt"]
  C["Scoped nftables policy, startup gate, session runtime guard"]
  N["Dedicated isolated virtual network"]
@@ -63,7 +63,7 @@ The hypervisor and guests share physical hardware with operational workloads. Th
 | **ROMULUS** | Reusable virtualization, isolation, runtime supervision and platform assurance |
 | **DC-11** | Original COC Phase 10 enterprise identity-security lab; planned ROMULUS consumer |
 | **ARES** | Future advanced multi-range cybersecurity environment |
-| DARKSTAR-MAIN-01 | Host-specific implementation and restricted operational records |
+| primary Linux engineering workstation | Host-specific implementation and restricted operational records |
 
 ## Operating boundary
 
